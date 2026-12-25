@@ -1,0 +1,52 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# Dataset files
+dataset/raw/
+dataset/processed/
+dataset/annotations/
+dataset/splits/
+
+# Media and recordings
+media/
+recordings/
+
+# Machine learning models
+models/
+*.h5
+*.keras
+*.onnx
+*.pt
+*.pth
+
+# Node dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary database testing
+backend/data/test_import.db
+backend/data/test_import.db-journal
